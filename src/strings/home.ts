@@ -267,8 +267,8 @@ export const FEATURES_MAC: Item[] = [
   },
   {
     text: {
-      en: "Dockable panes: the spectrum, the VU meter, the waveform, the lyrics, and both inspectors dock around the playlist or float in their own windows",
-      es: "Paneles acoplables: el analizador, el vúmetro, la forma de onda, las letras y los dos inspectores se acoplan alrededor de la playlist o flotan en sus propias ventanas",
+      en: "Dockable panes: the spectrum, the VU meter, the waveform, projectM, the lyrics, and both inspectors dock around the playlist or float in their own windows",
+      es: "Paneles acoplables: el analizador, el vúmetro, la forma de onda, projectM, las letras y los dos inspectores se acoplan alrededor de la playlist o flotan en sus propias ventanas",
     },
   },
   {
@@ -276,6 +276,20 @@ export const FEATURES_MAC: Item[] = [
       en: "The spectrum, VU meter, and waveform as toolbar items, in both the main window and the mini player",
       es: "El analizador, el vúmetro y la forma de onda como ítems de la barra de herramientas, tanto en la ventana principal como en el minirreproductor",
     },
+  },
+  {
+    text: {
+      en: `<a href="https://github.com/projectM-visualizer/projectm">projectM</a> visualizations: a pane that docks or floats, and goes full screen with the playback controls over the visuals`,
+      es: `Visualizaciones de <a href="https://github.com/projectM-visualizer/projectm">projectM</a>: un panel que se acopla o flota, y pasa a pantalla completa con los controles de reproducción sobre las visualizaciones`,
+    },
+    children: [
+      {
+        text: {
+          en: "250 presets from Cream of the Crop built in, with search; download all 9,795 (1.5 MB) or choose your own folder of presets",
+          es: "250 preajustes de Cream of the Crop incluidos, con búsqueda; descarga los 9.795 (1,5 MB) o elige tu propia carpeta de preajustes",
+        },
+      },
+    ],
   },
   {
     text: {

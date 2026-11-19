@@ -2,6 +2,8 @@
 // hold links or markup are HTML. The Spanish follows XPCog's own catalogue,
 // uicore/locale/es.po in the XPCog repository.
 
+import type { Item } from "../i18n";
+
 const AUR = "https://aur.archlinux.org/packages/xpcog";
 const AUR_INCIDENT =
   "https://archlinux.org/news/active-aur-malicious-packages-incident/";
@@ -19,7 +21,13 @@ export const xpcog = {
 
   nav: {
     cog: { en: "Cog for Mac and iOS", es: "Cog para Mac e iOS" },
+    features: { en: "Features", es: "Características" },
     releases: { en: "Releases", es: "Versiones" },
+  },
+
+  features: {
+    label: { en: "Features", es: "Características" },
+    title: { en: "What XPCog does", es: "Qué hace XPCog" },
   },
 
   hero: {
@@ -36,13 +44,13 @@ export const xpcog = {
       en:
         `XPCog is <a href="${REPO}">a port of Cog</a> in C++20 — a native WinUI 3 app on Windows, ` +
         "a native GNOME app in GTK 4 and libadwaita on Linux, and the same decoders, the same " +
-        "gapless engine, the same settings keys on both. It is early, and every build below is " +
-        "what CI published on the day it says.",
+        "gapless engine, the same settings keys on both. Every build below is what CI published " +
+        "on the day it says.",
       es:
         `XPCog es <a href="${REPO}">una adaptación de Cog</a> en C++20: una app nativa en WinUI 3 en Windows, ` +
         "una app nativa de GNOME en GTK 4 y libadwaita en Linux, y los mismos decodificadores, el mismo " +
-        "motor sin silencios entre pistas y las mismas claves de configuración en ambos. Está en una " +
-        "etapa temprana, y cada compilación de abajo es lo que la CI publicó el día que indica.",
+        "motor sin silencios entre pistas y las mismas claves de configuración en ambos. Cada " +
+        "compilación de abajo es lo que la CI publicó el día que indica.",
     },
     meta: {
       en: (version: string, date: string) =>
@@ -110,3 +118,135 @@ export const xpcog = {
     nothing: { en: "Nothing published yet.", es: "Aún no se ha publicado nada." },
   },
 };
+
+// ------------------------------------------------------------------ features
+// From XPCog's README and docs/FEATURES.md, as of 4.2.0. The Spanish uses the
+// words of uicore/locale/es.po, which differ from Cog's in places: lista de
+// reproducción, portada, espectro, reproductor mini.
+
+export const FEATURES: Item[] = [
+  {
+    text: {
+      en: "Gapless playback, across formats and across sample rates",
+      es: "Reproducción sin silencios entre pistas, incluso entre formatos y frecuencias de muestreo distintos",
+    },
+  },
+  {
+    text: {
+      en: "More than 800 file extensions through 23 decoders: FLAC, Ogg Vorbis, Opus, MP3, WavPack, and Musepack on their own decoders, and AAC, ALAC, WMA, AC3, DTS, TAK, TTA, and Monkey's Audio through FFmpeg",
+      es: "Más de 800 extensiones de archivo con 23 decodificadores: FLAC, Ogg Vorbis, Opus, MP3, WavPack y Musepack con decodificadores propios, y AAC, ALAC, WMA, AC3, DTS, TAK, TTA y Monkey's Audio mediante FFmpeg",
+    },
+    children: [
+      {
+        text: {
+          en: "Tracker modules, Commodore 64 tunes, chiptune rips, game audio through vgmstream, and the PSF family: PSF, PSF2, USF, GSF, 2SF, SNSF, SSF, DSF, NCSF, and QSF",
+          es: "Módulos de tracker, música del Commodore 64, chiptunes, audio de videojuegos mediante vgmstream y la familia PSF: PSF, PSF2, USF, GSF, 2SF, SNSF, SSF, DSF, NCSF y QSF",
+        },
+      },
+      {
+        text: {
+          en: "MIDI on a SoundFont bank (one ships with it), an emulated OPL3, or a Roland SC-55 from ROMs you supply",
+          es: "MIDI con un banco SoundFont (viene uno incluido), un OPL3 emulado o un Roland SC-55 a partir de ROMs que tú aportas",
+        },
+      },
+      {
+        text: {
+          en: "Archives played without unpacking them",
+          es: "Archivos comprimidos reproducidos sin descomprimirlos",
+        },
+      },
+    ],
+  },
+  {
+    text: {
+      en: "Cue sheets and Monkey's Audio Link files as tracks within one file, and HDCD decoding",
+      es: "Hojas CUE y archivos Monkey's Audio Link como pistas dentro de un mismo archivo, y decodificación de HDCD",
+    },
+  },
+  {
+    text: {
+      en: "Several playlists as tabs: look at one while another plays, with one queue across them all and undo in each",
+      es: "Varias listas de reproducción en pestañas: mira una mientras suena otra, con una sola cola para todas y deshacer en cada una",
+    },
+  },
+  {
+    text: {
+      en: "Internet radio, with SHOUTcast stream titles, HLS, and chained Ogg",
+      es: "Radio por internet, con títulos de SHOUTcast, HLS y Ogg encadenado",
+    },
+  },
+  {
+    text: {
+      en: "Scrobbling with Last.fm and ListenBrainz, or a server of your own that speaks ListenBrainz's API, with a queue that keeps your plays while you are offline",
+      es: "Scrobbling con Last.fm y ListenBrainz, o con un servidor propio que hable la API de ListenBrainz, con una cola que guarda tus reproducciones mientras no tienes conexión",
+    },
+  },
+  {
+    text: {
+      en: "Artwork embedded in the file, or the folder's <code>cover.jpg</code> or <code>folder.png</code> when it has none",
+      es: "Portadas incrustadas en el archivo, o el <code>cover.jpg</code> o <code>folder.png</code> de la carpeta cuando no trae ninguna",
+    },
+  },
+  {
+    text: {
+      en: `Lyrics from the file's tags or a <code>.lrc</code> file beside it, with timed lyrics followed line by line, and <a href="https://lrclib.net">LRCLIB</a> for tracks that have none, once you turn it on`,
+      es: `Letras desde las etiquetas del archivo o un archivo <code>.lrc</code> junto a él, con las letras sincronizadas seguidas línea a línea, y <a href="https://lrclib.net">LRCLIB</a> para las pistas que no tienen, una vez que lo activas`,
+    },
+  },
+  {
+    text: {
+      en: "Tag editor: edit the tags and cover of one file, or the tags of a whole selection at once, with any tag name and several values where the format keeps them",
+      es: "Editor de etiquetas: edita las etiquetas y la portada de un archivo, o las etiquetas de toda una selección a la vez, con cualquier nombre de etiqueta y varios valores donde el formato los admite",
+    },
+  },
+  {
+    text: {
+      en: "ReplayGain, a 31-band equalizer, stereo upmixed to 5.1 with FreeSurround, and pitch and tempo changed independently",
+      es: "ReplayGain, un ecualizador de 31 bandas, conversión de estéreo a 5.1 con FreeSurround, y tono y tempo ajustables por separado",
+    },
+  },
+  {
+    text: {
+      en: "A spectrum analyser, an oscilloscope, a VU meter, and a scrolling waveform as panes, and the playing track's waveform in the seek bar",
+      es: "Espectro, osciloscopio, vúmetro y forma de onda continua como paneles, y la forma de onda de la pista que suena en la barra de progreso",
+    },
+  },
+  {
+    text: {
+      en: "Signal Inspector, showing each stage from the decoder to the device, with levels, latency, and underruns",
+      es: "Inspector de señal, que muestra cada etapa desde el decodificador hasta el dispositivo, con niveles, latencia y subejecuciones",
+    },
+  },
+  {
+    text: {
+      en: "A file browser and a mini player",
+      es: "Un explorador de archivos y un reproductor mini",
+    },
+  },
+  {
+    text: {
+      en: "Media keys and Now Playing through SMTC on Windows and MPRIS on Linux, a tray icon, and track notifications",
+      es: "Teclas multimedia y «En reproducción» mediante SMTC en Windows y MPRIS en Linux, un icono en la bandeja y notificaciones de pista",
+    },
+    children: [
+      {
+        text: {
+          en: "On Windows, a taskbar badge and progress bar",
+          es: "En Windows, un distintivo y una barra de progreso en la barra de tareas",
+        },
+      },
+    ],
+  },
+  {
+    text: {
+      en: "Remote control (opt-in): a REST API over playback, the playlist, the equalizer, the settings, and the cover art, with an OpenAPI document and a page for trying it",
+      es: "Control remoto (opcional): una API REST sobre la reproducción, la lista de reproducción, el ecualizador, la configuración y la portada, con un documento OpenAPI y una página para probarla",
+    },
+  },
+  {
+    text: {
+      en: "In English and Spanish",
+      es: "En inglés y español",
+    },
+  },
+];

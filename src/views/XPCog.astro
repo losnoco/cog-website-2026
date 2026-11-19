@@ -3,7 +3,8 @@ import { DateTime } from "luxon";
 import Base from "../layouts/Base.astro";
 import { fetchReleases } from "../xpcog_releases";
 import { formatDate, formatSize, localePath, t, type Lang } from "../i18n";
-import { xpcog as s } from "../strings/xpcog";
+import ItemList from "../components/ItemList.astro";
+import { FEATURES, xpcog as s } from "../strings/xpcog";
 
 interface Props {
   lang: Lang;
@@ -30,6 +31,7 @@ const notesInEnglish = t(s.notesInEnglish, lang);
   brand={{ href: localePath(lang, "/xpcog"), label: "XPCog" }}
   nav={[
     { href: localePath(lang, "/"), label: s.nav.cog },
+    { href: "#features", label: s.nav.features },
     { href: "#releases", label: s.nav.releases },
     { href: "https://github.com/losnoco/XPCog", label: "GitHub", external: true },
     { href: "https://discord.gg/4A6mrhtfAz", label: "Discord", external: true },
@@ -104,6 +106,19 @@ const notesInEnglish = t(s.notesInEnglish, lang);
       }
     </div>
   </div>
+
+  <!-- Features -->
+  <section id="features" class="py-10 border-b border-border scroll-reveal-group">
+    <div class="sec-label">{t(s.features.label, lang)}</div>
+    <h2 class="text-heading font-bold tracking-heading mb-4">
+      {t(s.features.title, lang)}
+    </h2>
+    <ItemList
+      class="feature-list scroll-reveal-group"
+      items={FEATURES}
+      lang={lang}
+    />
+  </section>
 
   <!-- Releases -->
   <section

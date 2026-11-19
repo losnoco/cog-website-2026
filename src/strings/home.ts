@@ -210,6 +210,12 @@ export const FEATURES_EVERYWHERE: Item[] = [
   },
   {
     text: {
+      en: "Bauer (bs2b) crossfeed for stereo on headphones, with the Default, Chu Moy, and Jan Meier presets",
+      es: "Crossfeed de Bauer (bs2b) para el estéreo en audífonos, con los preajustes predeterminado, Chu Moy y Jan Meier",
+    },
+  },
+  {
+    text: {
       en: "Spectrum visualization, a stereo VU meter, and a waveform shown as an oscilloscope or a scrolling envelope",
       es: "Analizador, vúmetro estéreo y forma de onda, como osciloscopio o como envolvente en movimiento",
     },
@@ -264,6 +270,20 @@ export const FEATURES_MAC: Item[] = [
       en: "Playlist tabs: drag to reorder them, or drop files and tracks on one to add them to that playlist",
       es: "Pestañas de playlists: arrástralas para reordenarlas, o suelta archivos y pistas sobre una para añadirlos a esa playlist",
     },
+  },
+  {
+    text: {
+      en: "Tag editor: edit the tags, cover, and chapters of a file from the playlist, or the tags of several files at once, even while they play",
+      es: "Editor de etiquetas: edita las etiquetas, la carátula y los capítulos de un archivo desde la playlist, o las etiquetas de varios archivos a la vez, incluso mientras suenan",
+    },
+    children: [
+      {
+        text: {
+          en: "Chapters in MP3, MP4, and Matroska files; MP4 chapters are written both ways, so every player shows them",
+          es: "Capítulos en archivos MP3, MP4 y Matroska; los de MP4 se escriben de las dos formas, para que todos los reproductores los muestren",
+        },
+      },
+    ],
   },
   {
     text: {
@@ -511,7 +531,12 @@ export const FORMATS_RIGHT: Item[] = [
       { text: "Syntrax/Jaytrax" },
     ],
   },
-  { text: "SID" },
+  {
+    text: {
+      en: "SID, with each song's length from the High Voltage SID Collection's database when the tune is in a copy of the collection",
+      es: "SID, con la duración de cada canción según la base de datos de la High Voltage SID Collection cuando el archivo está en una copia de la colección",
+    },
+  },
   {
     text: { en: "Game music", es: "Música de videojuegos" },
     children: [

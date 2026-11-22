@@ -176,9 +176,12 @@ export const FEATURES: Item[] = [
     },
   },
   {
+    // Last.fm is out for now, on principle: from 1 December 2026 an API key only
+    // works while its owner pays for Pro. Put it back ("Last.fm and ListenBrainz")
+    // if Last.fm goes back to free API keys.
     text: {
-      en: "Scrobbling with Last.fm and ListenBrainz, or a server of your own that speaks ListenBrainz's API, with a queue that keeps your plays while you are offline",
-      es: "Scrobbling con Last.fm y ListenBrainz, o con un servidor propio que hable la API de ListenBrainz, con una cola que guarda tus reproducciones mientras no tienes conexión",
+      en: `Scrobbling with ListenBrainz, or a server of your own that speaks its API, with a queue that keeps your plays while you are offline. Last.fm is out for now, on principle: <a href="https://support.last.fm/t/api-keys-will-require-pro-from-1st-december/121030">from December 1st, Last.fm makes app developers pay for Pro to use its API</a>`,
+      es: `Scrobbling con ListenBrainz, o con un servidor propio que hable su API, con una cola que guarda tus reproducciones mientras no tienes conexión. Last.fm queda fuera por ahora, por principio: <a href="https://support.last.fm/t/api-keys-will-require-pro-from-1st-december/121030">desde el 1 de diciembre, Last.fm obliga a quienes desarrollan apps a pagar Pro para usar su API</a>`,
     },
   },
   {

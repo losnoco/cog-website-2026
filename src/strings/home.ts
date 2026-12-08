@@ -231,6 +231,32 @@ export const FEATURES_EVERYWHERE: Item[] = [
   },
   {
     text: {
+      en: "Music Analysis (opt-in, macOS and iOS 27 or later): Apple's on-device models find a track's tempo, key, loudness, vocals, and sections, in any format Cog plays, chiptunes and CUE tracks included. Nothing is sent anywhere.",
+      es: "Análisis musical (opcional, macOS e iOS 27 o posterior): los modelos de Apple, en el propio dispositivo, encuentran el tempo, la tonalidad, la sonoridad, las voces y las secciones de una pista, en cualquier formato que Cog reproduzca, chiptunes y pistas de hojas CUE incluidos. No se envía nada a ninguna parte.",
+    },
+    children: [
+      {
+        text: {
+          en: "Tempo, key, loudness, and vocals in the track info",
+          es: "Tempo, tonalidad, sonoridad y voces en la información de la pista",
+        },
+      },
+      {
+        text: {
+          en: "The Track Map: the track end to end, with its sections, key changes, a lane each for vocals, drums, bass, and other instruments, its loudness, and its bars and beats. Click to play from any point, and zoom down to five seconds across.",
+          es: "El mapa de la pista: la pista de principio a fin, con sus secciones, los cambios de tonalidad, un carril para las voces, la batería, el bajo y los demás instrumentos, su sonoridad, y sus compases y pulsos. Haz clic para reproducir desde cualquier punto, y acerca hasta ver cinco segundos de lado a lado.",
+        },
+      },
+      {
+        text: {
+          en: "The track's sections shaded on the waveform seek bar",
+          es: "Las secciones de la pista sombreadas en la barra de progreso con forma de onda",
+        },
+      },
+    ],
+  },
+  {
+    text: {
       en: "Spatial audio: surround tracks are spatialized on headphones and speakers with Apple's renderer and your personalized HRTF, with head tracking on AirPods",
       es: "Audio espacial: las pistas con sonido envolvente se espacializan en audífonos y parlantes con el renderizador de Apple y tu HRTF personalizada, con seguimiento de la cabeza en AirPods",
     },

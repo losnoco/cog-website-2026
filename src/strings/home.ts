@@ -316,8 +316,8 @@ export const FEATURES_MAC: Item[] = [
   },
   {
     text: {
-      en: "Dockable panes: the spectrum, the VU meter, the waveform, projectM, the lyrics, and both inspectors dock around the playlist or float in their own windows",
-      es: "Paneles acoplables: el analizador, el vúmetro, la forma de onda, projectM, las letras y los dos inspectores se acoplan alrededor de la playlist o flotan en sus propias ventanas",
+      en: "Dockable panes: the spectrum, the VU meter, the waveform, projectM, the Track Map, the lyrics, and both inspectors dock around the playlist or float in their own windows",
+      es: "Paneles acoplables: el analizador, el vúmetro, la forma de onda, projectM, el mapa de la pista, las letras y los dos inspectores se acoplan alrededor de la playlist o flotan en sus propias ventanas",
     },
   },
   {

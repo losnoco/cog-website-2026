@@ -192,6 +192,14 @@ export const FEATURES_EVERYWHERE: Item[] = [
       en: "Track info: tags, format, ReplayGain values, and play counts, as the Mac's Info Inspector shows them",
       es: "Información de la pista: etiquetas, formato, valores de ReplayGain y recuento de reproducciones, como los muestra el inspector de información del Mac",
     },
+    children: [
+      {
+        text: {
+          en: "Or every raw tag the file holds, under its own name",
+          es: "O todas las etiquetas del archivo tal cual, cada una con su propio nombre",
+        },
+      },
+    ],
   },
   {
     text: {
@@ -287,6 +295,26 @@ export const FEATURES_MAC: Item[] = [
       en: "Global hotkeys, notifications, and AppleScript support",
       es: "Atajos globales, notificaciones y compatibilidad con AppleScript",
     },
+    children: [
+      {
+        text: {
+          en: "AppleScript reads and sets the player's state, position, and volume, under the names Music gives them",
+          es: "AppleScript lee y cambia el estado, la posición y el volumen del reproductor, con los nombres que les da Música",
+        },
+      },
+      {
+        text: {
+          en: "Volume Up and Down move in steps you choose",
+          es: "Subir y Bajar volumen avanzan en pasos que eliges",
+        },
+      },
+    ],
+  },
+  {
+    text: {
+      en: "Jump to Time (⌘J): type a position in the playing track to seek there",
+      es: "Ir a un tiempo (⌘J): escribe una posición de la pista en reproducción para saltar a ella",
+    },
   },
   {
     text: {
@@ -298,6 +326,12 @@ export const FEATURES_MAC: Item[] = [
     text: {
       en: "Playlist tabs: drag to reorder them, or drop files and tracks on one to add them to that playlist",
       es: "Pestañas de playlists: arrástralas para reordenarlas, o suelta archivos y pistas sobre una para añadirlos a esa playlist",
+    },
+  },
+  {
+    text: {
+      en: "The playlist in columns, a Comment column among them, or in a simple layout of two-line rows with album art, as on iPhone and iPad; the playing track is shown in bold",
+      es: "La playlist en columnas, entre ellas una de comentarios, o en una disposición simple de filas de dos líneas con carátula, como en iPhone y iPad; la pista en reproducción se muestra en negrita",
     },
   },
   {
@@ -366,9 +400,23 @@ export const FEATURES_MAC: Item[] = [
   },
   {
     text: {
-      en: "Remote Control (opt-in, macOS 13 or later): once you turn it on, the bundled <code>cog-mcp</code> tool lets MCP clients such as AI assistants control playback and the playlist",
-      es: "Control remoto (opcional, macOS 13 o posterior): una vez que lo activas, la herramienta <code>cog-mcp</code> incluida permite que clientes MCP, como los asistentes de IA, controlen la reproducción y la playlist",
+      en: "Remote Control (opt-in, macOS 13 or later): once you turn it on, the bundled <code>cog-mcp</code> tool lets MCP clients such as AI assistants control playback and the playlists",
+      es: "Control remoto (opcional, macOS 13 o posterior): una vez que lo activas, la herramienta <code>cog-mcp</code> incluida permite que clientes MCP, como los asistentes de IA, controlen la reproducción y las playlists",
     },
+    children: [
+      {
+        text: {
+          en: "An HTTP API, on this Mac or across the network with a token, documented with OpenAPI and an interactive reference, with player changes streamed live",
+          es: "Una API HTTP, en este Mac o en la red con un token, documentada con OpenAPI y una referencia interactiva, que transmite en vivo los cambios del reproductor",
+        },
+      },
+      {
+        text: {
+          en: "A web remote for any browser: Now Playing in the album's colors, the playlists with search, ratings, and the track's info and signal path. Pair a phone by scanning a QR code.",
+          es: "Un control remoto web para cualquier navegador: En reproducción con los colores del álbum, las playlists con búsqueda, calificaciones, y la información y la ruta de la señal de la pista. Vincula un teléfono escaneando un código QR.",
+        },
+      },
+    ],
   },
 ];
 
@@ -519,11 +567,17 @@ export const FORMATS_RIGHT: Item[] = [
       {
         text: {
           en:
-            `SoundFont, DLS, and embedded soundbank support via a <a href="https://github.com/kode54/spessasynth_core_c">native port</a> ` +
+            `SoundFont (SF2, SF3, and SF4), DLS, and embedded soundbank support via a <a href="https://github.com/kode54/spessasynth_core_c">native port</a> ` +
             `of the <a href="https://github.com/spessasus/SpessaSynth">SpessaSynth</a> synthesizer`,
           es:
-            `Compatibilidad con SoundFont, DLS y bancos de sonido incrustados mediante una <a href="https://github.com/kode54/spessasynth_core_c">adaptación nativa</a> ` +
+            `Compatibilidad con SoundFont (SF2, SF3 y SF4), DLS y bancos de sonido incrustados mediante una <a href="https://github.com/kode54/spessasynth_core_c">adaptación nativa</a> ` +
             `del sintetizador <a href="https://github.com/spessasus/SpessaSynth">SpessaSynth</a>`,
+        },
+      },
+      {
+        text: {
+          en: "Yamaha XG files play with an XG SoundFont of their own, if you set one, and with the instruments and effects their bulk dumps set up",
+          es: "Los archivos Yamaha XG suenan con una SoundFont XG propia, si eliges una, y con los instrumentos y efectos que configuran sus volcados de datos",
         },
       },
       {
@@ -569,8 +623,12 @@ export const FORMATS_RIGHT: Item[] = [
   {
     text: { en: "Game music", es: "Música de videojuegos" },
     children: [
-      { text: "GBS (Game Boy)" },
-      { text: "NSF (Nintendo)" },
+      {
+        text: {
+          en: "GBS (Game Boy) and NSF (Nintendo), with track titles, lengths, and fades from the playlists beside a rip, including NEZplug's one-per-track playlists",
+          es: "GBS (Game Boy) y NSF (Nintendo), con títulos, duraciones y fundidos de las pistas tomados de las playlists junto al rip, incluidas las de NEZplug, una por pista",
+        },
+      },
       {
         text: {
           en: "SPC and SNSF (Super Nintendo)",
@@ -600,7 +658,10 @@ export const FORMATS_RIGHT: Item[] = [
     ],
   },
   {
-    text: { en: "Archive files", es: "Archivos comprimidos" },
+    text: {
+      en: "Archive files; an archive holding a single rip with several tracks, such as an NSF, lists them all",
+      es: "Archivos comprimidos; un archivo comprimido que contiene un solo rip de varias pistas, como un NSF, las muestra todas",
+    },
     children: [{ text: "ZIP" }, { text: "RAR" }, { text: "GZip" }, { text: "7Z" }],
   },
 ];

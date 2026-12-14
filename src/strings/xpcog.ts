@@ -8,15 +8,20 @@ const AUR = "https://aur.archlinux.org/packages/xpcog";
 const AUR_INCIDENT =
   "https://archlinux.org/news/active-aur-malicious-packages-incident/";
 const REPO = "https://github.com/losnoco/XPCog";
+// The SHA-256 of the certificate that signs the Android APK, as XPCog's CI
+// pins it (CERT_SHA256 in .github/workflows/ci.yml). The Google Play build
+// will carry the same key, so the two update over each other.
+const CERT_SHA256 =
+  "c5:15:38:ac:2c:4a:4b:34:49:0f:94:48:9d:90:b7:50:02:3f:27:27:b1:c4:c6:db:88:71:9b:dd:6a:cd:dd:ac";
 
 export const xpcog = {
   title: {
-    en: "XPCog — Cog for Windows and Linux",
-    es: "XPCog — Cog para Windows y Linux",
+    en: "XPCog — Cog for Windows, Linux and Android",
+    es: "XPCog — Cog para Windows, Linux y Android",
   },
   description: {
-    en: "XPCog is a port of Cog to Windows and Linux. Downloads for every release.",
-    es: "XPCog es una adaptación de Cog para Windows y Linux. Descargas de todas las versiones.",
+    en: "XPCog is a port of Cog to Windows, Linux and Android. Downloads for every release.",
+    es: "XPCog es una adaptación de Cog para Windows, Linux y Android. Descargas de todas las versiones.",
   },
 
   nav: {
@@ -32,24 +37,25 @@ export const xpcog = {
 
   hero: {
     label: {
-      en: "Audio Player for Windows and Linux",
-      es: "Reproductor de audio para Windows y Linux",
+      en: "Audio Player for Windows, Linux and Android",
+      es: "Reproductor de audio para Windows, Linux y Android",
     },
     title: {
-      en: "Cog, for Windows and Linux.",
-      es: "Cog, para Windows y Linux.",
+      en: "Cog, for Windows, Linux and Android.",
+      es: "Cog, para Windows, Linux y Android.",
     },
     /** HTML. */
     intro: {
       en:
         `XPCog is <a href="${REPO}">a port of Cog</a> in C++20 — a native WinUI 3 app on Windows, ` +
-        "a native GNOME app in GTK 4 and libadwaita on Linux, and the same decoders, the same " +
-        "gapless engine, the same settings keys on both. Every build below is what CI published " +
+        "a native GNOME app in GTK 4 and libadwaita on Linux, a Jetpack Compose app on Android, " +
+        "and the same decoders, the same gapless engine, the same settings keys on all three. Every build below is what CI published " +
         "on the day it says.",
       es:
         `XPCog es <a href="${REPO}">una adaptación de Cog</a> en C++20: una app nativa en WinUI 3 en Windows, ` +
-        "una app nativa de GNOME en GTK 4 y libadwaita en Linux, y los mismos decodificadores, el mismo " +
-        "motor sin silencios entre pistas y las mismas claves de configuración en ambos. Cada " +
+        "una app nativa de GNOME en GTK 4 y libadwaita en Linux, una app en Jetpack Compose en Android, " +
+        "y los mismos decodificadores, el mismo motor sin silencios entre pistas y las mismas claves " +
+        "de configuración en los tres. Cada " +
         "compilación de abajo es lo que la CI publicó el día que indica.",
     },
     meta: {
@@ -66,12 +72,21 @@ export const xpcog = {
         "Microsoft's Windows App Runtime if it is missing. " +
         "<strong>Linux</strong> x86_64, with GTK 4.22 and libadwaita 1.9 or newer from your " +
         "distribution — Ubuntu 26.04, Fedora 44, Arch, or anything on GNOME 50 or later. " +
+        "<strong>Android</strong> 9 or later, 64-bit Arm — every phone of the last several years. " +
+        "It is not on Google Play yet: allow your browser or file manager to install apps, then " +
+        "open the APK; later versions install over it and keep your playlists and settings. " +
+        `It is signed with XPCog's own key, SHA-256 <code class="cert-digest">${CERT_SHA256}</code>. ` +
         `No macOS build: on a Mac, <a href="${cogHref}">Cog itself</a> is the player.`,
       es: (cogHref: string) =>
         "<strong>Windows</strong> 10 versión 1809 o posterior, de 64 bits; el instalador " +
         "descarga el Windows App Runtime de Microsoft si falta. " +
         "<strong>Linux</strong> x86_64, con GTK 4.22 y libadwaita 1.9 o posterior de tu " +
         "distribución: Ubuntu 26.04, Fedora 44, Arch o cualquiera con GNOME 50 o posterior. " +
+        "<strong>Android</strong> 9 o posterior, ARM de 64 bits: cualquier teléfono de los últimos años. " +
+        "Todavía no está en Google Play: permite que tu navegador o administrador de archivos " +
+        "instale apps y abre el APK; las versiones siguientes se instalan encima y conservan tus " +
+        "listas de reproducción y tu configuración. " +
+        `Está firmado con la clave propia de XPCog, SHA-256 <code class="cert-digest">${CERT_SHA256}</code>. ` +
         `No hay versión para macOS: en un Mac, el reproductor es <a href="${cogHref}">el propio Cog</a>.`,
     },
     /** HTML. */

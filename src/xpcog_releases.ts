@@ -2,8 +2,8 @@
  * The XPCog release list, read from GitHub at build time.
  *
  * Cog's downloads come from a Sparkle appcast. XPCog has none: its CI publishes
- * one GitHub release per version bump, with the Windows installer and the Linux
- * tarball attached (1.x releases also carry a macOS disk image, which stays
+ * one GitHub release per version bump, with the Windows installer, the Linux
+ * tarball and (from 5.1.1) the Android APK attached (1.x releases also carry a macOS disk image, which stays
  * listed as a legacy download; 2.0.0 dropped the macOS port), so the releases API is the feed. Because this is read at
  * build time and not in the browser, a new XPCog release only reaches the site
  * when the site is rebuilt — which is what the Netlify build hook XPCog's
@@ -22,7 +22,7 @@ const REPO = "losnoco/XPCog";
  */
 const VERSION_TAG = /^v(\d+\.\d+\.\d+)$/;
 
-export type Platform = "windows" | "macos" | "linux";
+export type Platform = "windows" | "macos" | "linux" | "android";
 
 /**
  * Extension → platform. The installer names carry nothing else to go on.
@@ -44,10 +44,13 @@ const PLATFORMS: { suffix: string; platform: Platform; label: string }[] = [
   { suffix: ".exe", platform: "windows", label: "Windows" },
   { suffix: ".dmg", platform: "macos", label: "macOS" },
   { suffix: ".tar.gz", platform: "linux", label: "Linux" },
+  // `XPCog-<version>-arm64.apk`, from 5.1.1 on. Matched on `.apk` alone so a
+  // second ABI, should one ever ship, is not dropped without a word.
+  { suffix: ".apk", platform: "android", label: "Android" },
 ];
 
 /** The order downloads are offered in, whichever order GitHub lists them. */
-const PLATFORM_ORDER: Platform[] = ["windows", "macos", "linux"];
+const PLATFORM_ORDER: Platform[] = ["windows", "macos", "linux", "android"];
 
 export interface ReleaseAsset {
   name: string;

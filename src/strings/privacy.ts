@@ -51,7 +51,7 @@ export const policyPage = {
   contents: { en: "Contents", es: "Contenido" },
   nav: {
     cog: { en: "Cog for Mac and iOS", es: "Cog para Mac e iOS" },
-    xpcog: { en: "XPCog for Windows and Linux", es: "XPCog para Windows y Linux" },
+    xpcog: { en: "XPCog for Windows, Linux and Android", es: "XPCog para Windows, Linux y Android" },
   },
   /** The nav link to the other app's policy, named for that app. */
   other: {

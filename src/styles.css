@@ -201,6 +201,8 @@
     font-family: var(--font-mono-qp);
     font-size: 0.9em;
   }
+  /* The APK's certificate digest: 95 characters with no space to break on. */
+  .install-note .cert-digest { overflow-wrap: anywhere; }
 
   /* Buttons — shared base */
   .btn {

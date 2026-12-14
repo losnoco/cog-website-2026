@@ -1,4 +1,4 @@
-// XPCog's privacy policy, for Windows, Linux and Android (unreleased). Written from the
+// XPCog's privacy policy, for Windows, Linux and Android. Written from the
 // XPCog repository's code; the facts each part rests on are noted beside it,
 // so that a change there can be traced here. The Spanish follows XPCog's own
 // catalogue, uicore/locale/es.po. See src/strings/privacy.ts.
@@ -41,8 +41,8 @@ export const xpcogPolicy: Policy = {
     es: "Política de privacidad — XPCog",
   },
   description: {
-    en: "What XPCog for Windows and Linux — and for Android, once it is released — keeps on your device, and the little it sends, to whom and when.",
-    es: "Qué guarda XPCog para Windows y Linux —y para Android, cuando se publique— en tu dispositivo, y lo poco que envía, a quién y cuándo.",
+    en: "What XPCog for Windows, Linux and Android keeps on your device, and the little it sends, to whom and when.",
+    es: "Qué guarda XPCog para Windows, Linux y Android en tu dispositivo, y lo poco que envía, a quién y cuándo.",
   },
   heroTitle: {
     en: "Nothing comes back to us.",
@@ -301,16 +301,16 @@ export const xpcogPolicy: Policy = {
           `<p>XPCog's builds are published on ${link(GITHUB_PRIVACY, "GitHub")}, and the Arch ` +
           `package is in the AUR. Those sites see your download as they see any other, under ` +
           `their own policies. XPCog is not sold through any store.</p>` +
-          `<p>The Android version has not been released yet: it is not on Google Play, and ` +
-          `there is no APK to download. What this policy says about Android describes it as ` +
-          `it will ship.</p>`,
+          `<p>The Android version is an APK attached to the same GitHub releases, from 5.1.1 ` +
+          `on. It is not on Google Play yet; when it is, Google will see that download under ` +
+          `its own policy.</p>`,
         es:
           `<p>Las compilaciones de XPCog se publican en ${link(GITHUB_PRIVACY, "GitHub")}, y el ` +
           `paquete de Arch está en el AUR. Esos sitios ven tu descarga como ven cualquier otra, ` +
           `bajo sus propias políticas. XPCog no se vende en ninguna tienda.</p>` +
-          `<p>La versión para Android todavía no se ha publicado: no está en Google Play y no ` +
-          `hay un APK para descargar. Lo que esta política dice de Android la describe tal como ` +
-          `se publicará.</p>`,
+          `<p>La versión para Android es un APK adjunto a las mismas versiones de GitHub, desde ` +
+          `la 5.1.1. Todavía no está en Google Play; cuando lo esté, Google verá esa descarga ` +
+          `bajo su propia política.</p>`,
       },
     },
     {

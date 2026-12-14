@@ -1,4 +1,4 @@
-// XPCog's privacy policy, for Windows, Linux and Android. Written from the
+// XPCog's privacy policy, for Windows, Linux and Android (unreleased). Written from the
 // XPCog repository's code; the facts each part rests on are noted beside it,
 // so that a change there can be traced here. The Spanish follows XPCog's own
 // catalogue, uicore/locale/es.po. See src/strings/privacy.ts.
@@ -41,8 +41,8 @@ export const xpcogPolicy: Policy = {
     es: "Política de privacidad — XPCog",
   },
   description: {
-    en: "What XPCog for Windows, Linux and Android keeps on your device, and the little it sends, to whom and when.",
-    es: "Qué guarda XPCog para Windows, Linux y Android en tu dispositivo, y lo poco que envía, a quién y cuándo.",
+    en: "What XPCog for Windows and Linux — and for Android, once it is released — keeps on your device, and the little it sends, to whom and when.",
+    es: "Qué guarda XPCog para Windows y Linux —y para Android, cuando se publique— en tu dispositivo, y lo poco que envía, a quién y cuándo.",
   },
   heroTitle: {
     en: "Nothing comes back to us.",
@@ -109,7 +109,8 @@ export const xpcogPolicy: Policy = {
           `<li>Waveforms and other caches, and listens waiting to be sent to ListenBrainz.</li>` +
           `<li>Tokens for ListenBrainz and the remote control, in your system's credential ` +
           `store — Windows Credential Manager, or the Secret Service (such as GNOME Keyring or ` +
-          `KWallet) on Linux — never in the settings file.</li>` +
+          `KWallet) on Linux — never in the settings file. On Android, the ListenBrainz token is ` +
+          `encrypted with a key that never leaves the Android Keystore.</li>` +
           `</ul>` +
           `<p>Where they are:</p>` +
           `<ul>` +
@@ -121,8 +122,8 @@ export const xpcogPolicy: Policy = {
           `<code>~/.local/share/LoSnoCo/XPCog</code> and <code>~/.cache/LoSnoCo/XPCog</code>.</li>` +
           `<li>Android: the app's private storage, removed with the app. If your device backs up ` +
           `apps to your Google account, or you move to a new phone, Android takes your settings ` +
-          `and the library database with it — not the caches, and not your folder permissions, ` +
-          `which you grant again on the new device.</li>` +
+          `and the library database with it — not the caches, not your ListenBrainz token, and ` +
+          `not your folder permissions, which you grant again on the new device.</li>` +
           `</ul>` +
           `<p>The track playing is shown to your system's media controls — on Windows, the ` +
           `media overlay and lock screen; on Linux, MPRIS and desktop notifications; on ` +
@@ -139,7 +140,9 @@ export const xpcogPolicy: Policy = {
           `ListenBrainz.</li>` +
           `<li>Los tokens de ListenBrainz y del control remoto, en el almacén de credenciales de ` +
           `tu sistema —el Administrador de credenciales de Windows, o el Secret Service (como ` +
-          `GNOME Keyring o KWallet) en Linux—, nunca en el archivo de configuración.</li>` +
+          `GNOME Keyring o KWallet) en Linux—, nunca en el archivo de configuración. En ` +
+          `Android, el token de ListenBrainz se cifra con una clave que nunca sale del ` +
+          `Android Keystore.</li>` +
           `</ul>` +
           `<p>Dónde están:</p>` +
           `<ul>` +
@@ -152,8 +155,9 @@ export const xpcogPolicy: Policy = {
           `<code>~/.local/share/LoSnoCo/XPCog</code> y <code>~/.cache/LoSnoCo/XPCog</code>.</li>` +
           `<li>Android: el almacenamiento privado de la app, que se borra con ella. Si tu ` +
           `dispositivo respalda las apps en tu cuenta de Google, o te cambias de teléfono, ` +
-          `Android se lleva tu configuración y la base de datos de la biblioteca; no las cachés ` +
-          `ni los permisos de carpetas, que vuelves a dar en el dispositivo nuevo.</li>` +
+          `Android se lleva tu configuración y la base de datos de la biblioteca; no las cachés, ` +
+          `ni tu token de ListenBrainz, ni los permisos de carpetas, que vuelves a dar en el ` +
+          `dispositivo nuevo.</li>` +
           `</ul>` +
           `<p>La pista que suena se muestra en los controles multimedia de tu sistema —en ` +
           `Windows, el panel multimedia y la pantalla de bloqueo; en Linux, MPRIS y las ` +
@@ -175,7 +179,7 @@ export const xpcogPolicy: Policy = {
           `album; its length and track number; any MusicBrainz ID in its tags; when you started ` +
           `it; and that XPCog, with its version, played it. It also says what is playing now, ` +
           `and checks your token. A track counts once you have heard half of it, or four ` +
-          `minutes.</p>` +
+          `minutes; tracks shorter than 30 seconds are never sent.</p>` +
           `<p>Listens that can't be sent wait on your device until they can. Disconnecting ` +
           `deletes the token. Listens already sent are kept by ListenBrainz, which makes them ` +
           `public on your profile; delete them there.</p>` +
@@ -197,8 +201,7 @@ export const xpcogPolicy: Policy = {
           `it.</p>` +
           `<p>That is all. XPCog never checks for updates by itself; new versions are on ` +
           `${link(GITHUB_PRIVACY, "GitHub")} and on this website. Links in About and Preferences ` +
-          `only open your browser. Last.fm scrobbling is not included in current builds, and on ` +
-          `Android, ListenBrainz and LRCLIB can't be turned on yet.</p>`,
+          `only open your browser. Last.fm scrobbling is not included in current builds.</p>`,
         es:
           `<h3>ListenBrainz — si lo conectas</h3>` +
           `<p>Si conectas una cuenta de ListenBrainz, XPCog le cuenta a ` +
@@ -207,7 +210,8 @@ export const xpcogPolicy: Policy = {
           `título y el álbum; su duración y número de pista; el identificador de MusicBrainz que ` +
           `traigan sus etiquetas; cuándo empezaste a escucharla; y que la reprodujo XPCog, con su ` +
           `versión. También avisa qué está sonando ahora y verifica tu token. Una pista cuenta ` +
-          `cuando escuchaste la mitad, o cuatro minutos.</p>` +
+          `cuando escuchaste la mitad, o cuatro minutos; las pistas de menos de 30 segundos ` +
+          `nunca se envían.</p>` +
           `<p>Las escuchas que no se pudieron enviar esperan en tu dispositivo hasta que se ` +
           `pueda. Desconectar borra el token. Las escuchas ya enviadas las guarda ListenBrainz, ` +
           `que las muestra públicamente en tu perfil; bórralas allí.</p>` +
@@ -227,8 +231,7 @@ export const xpcogPolicy: Policy = {
           `<p>Eso es todo. XPCog nunca busca actualizaciones por su cuenta; las versiones nuevas ` +
           `están en ${link(GITHUB_PRIVACY, "GitHub")} y en este sitio. Los enlaces de Acerca de ` +
           `y Preferencias solo abren tu navegador. El scrobbling a Last.fm no viene en las ` +
-          `compilaciones actuales, y en Android todavía no se pueden activar ListenBrainz ni ` +
-          `LRCLIB.</p>`,
+          `compilaciones actuales.</p>`,
       },
     },
     {
@@ -297,11 +300,17 @@ export const xpcogPolicy: Policy = {
         en:
           `<p>XPCog's builds are published on ${link(GITHUB_PRIVACY, "GitHub")}, and the Arch ` +
           `package is in the AUR. Those sites see your download as they see any other, under ` +
-          `their own policies. XPCog is not sold through any store.</p>`,
+          `their own policies. XPCog is not sold through any store.</p>` +
+          `<p>The Android version has not been released yet: it is not on Google Play, and ` +
+          `there is no APK to download. What this policy says about Android describes it as ` +
+          `it will ship.</p>`,
         es:
           `<p>Las compilaciones de XPCog se publican en ${link(GITHUB_PRIVACY, "GitHub")}, y el ` +
           `paquete de Arch está en el AUR. Esos sitios ven tu descarga como ven cualquier otra, ` +
-          `bajo sus propias políticas. XPCog no se vende en ninguna tienda.</p>`,
+          `bajo sus propias políticas. XPCog no se vende en ninguna tienda.</p>` +
+          `<p>La versión para Android todavía no se ha publicado: no está en Google Play y no ` +
+          `hay un APK para descargar. Lo que esta política dice de Android la describe tal como ` +
+          `se publicará.</p>`,
       },
     },
     {

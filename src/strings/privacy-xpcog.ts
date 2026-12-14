@@ -93,7 +93,8 @@ export const xpcogPolicy: Policy = {
     {
       // platform/src/windows/WindowsSettings.cpp,
       // platform/src/common/CommonSettings.cpp, core/src/library/Library.cpp,
-      // packaging/windows/XPCog.nsi.in (uninstall keeps settings).
+      // packaging/windows/XPCog.nsi.in (uninstall keeps settings),
+      // app-android res/xml/data_extraction_rules.xml (what Android backs up).
       id: "device",
       heading: { en: "What stays on your device", es: "Lo que se queda en tu dispositivo" },
       body: {
@@ -118,8 +119,10 @@ export const xpcogPolicy: Policy = {
           `in case you reinstall; delete those to remove them.</li>` +
           `<li>Linux: <code>~/.config/LoSnoCo/XPCog.conf</code>, ` +
           `<code>~/.local/share/LoSnoCo/XPCog</code> and <code>~/.cache/LoSnoCo/XPCog</code>.</li>` +
-          `<li>Android: the app's private storage, removed with the app. Android may include it ` +
-          `in a backup to your Google account, as your device's backup settings say.</li>` +
+          `<li>Android: the app's private storage, removed with the app. If your device backs up ` +
+          `apps to your Google account, or you move to a new phone, Android takes your settings ` +
+          `and the library database with it — not the caches, and not your folder permissions, ` +
+          `which you grant again on the new device.</li>` +
           `</ul>` +
           `<p>The track playing is shown to your system's media controls — on Windows, the ` +
           `media overlay and lock screen; on Linux, MPRIS and desktop notifications; on ` +
@@ -147,9 +150,10 @@ export const xpcogPolicy: Policy = {
           `si reinstalas; bórralas para eliminarlas.</li>` +
           `<li>Linux: <code>~/.config/LoSnoCo/XPCog.conf</code>, ` +
           `<code>~/.local/share/LoSnoCo/XPCog</code> y <code>~/.cache/LoSnoCo/XPCog</code>.</li>` +
-          `<li>Android: el almacenamiento privado de la app, que se borra con ella. Android puede ` +
-          `incluirlo en un respaldo en tu cuenta de Google, según la configuración de respaldo ` +
-          `de tu dispositivo.</li>` +
+          `<li>Android: el almacenamiento privado de la app, que se borra con ella. Si tu ` +
+          `dispositivo respalda las apps en tu cuenta de Google, o te cambias de teléfono, ` +
+          `Android se lleva tu configuración y la base de datos de la biblioteca; no las cachés ` +
+          `ni los permisos de carpetas, que vuelves a dar en el dispositivo nuevo.</li>` +
           `</ul>` +
           `<p>La pista que suena se muestra en los controles multimedia de tu sistema —en ` +
           `Windows, el panel multimedia y la pantalla de bloqueo; en Linux, MPRIS y las ` +
@@ -256,15 +260,17 @@ export const xpcogPolicy: Policy = {
       },
     },
     {
-      // app-android/app/src/main/AndroidManifest.xml,
+      // app-android/app/src/main/AndroidManifest.xml (no storage permission
+      // since 1a6cf1d; folders come from the Storage Access Framework),
       // packaging/flatpak/co.losno.XPCog.yml.
       id: "permissions",
       heading: { en: "What XPCog asks permission for", es: "Qué permisos pide XPCog" },
       body: {
         en:
           `<ul>` +
-          `<li>On Android: access to all files, to find and play your music wherever it is; ` +
-          `internet access, for streams; and running in the foreground while it plays.</li>` +
+          `<li>On Android: no storage permission. XPCog reads only the folders you pick in ` +
+          `Android's folder picker. It asks for internet access, for streams, and to run in ` +
+          `the foreground while it plays.</li>` +
           `<li>As a Flatpak on Linux: your home and Music folders, the network, sound, and the ` +
           `desktop services above, plus the Secret Service for tokens.</li>` +
           `<li>On Windows, and installed normally on Linux, it runs with your user account's ` +
@@ -273,9 +279,9 @@ export const xpcogPolicy: Policy = {
           `<p>XPCog does not use your camera, microphone, contacts or location.</p>`,
         es:
           `<ul>` +
-          `<li>En Android: acceso a todos los archivos, para encontrar y reproducir tu música ` +
-          `dondequiera que esté; acceso a internet, para los streams; y ejecutarse en primer ` +
-          `plano mientras reproduce.</li>` +
+          `<li>En Android: ningún permiso de almacenamiento. XPCog lee solo las carpetas que ` +
+          `eliges en el selector de carpetas de Android. Pide acceso a internet, para los ` +
+          `streams, y ejecutarse en primer plano mientras reproduce.</li>` +
           `<li>Como Flatpak en Linux: tus carpetas personal y Música, la red, el sonido y los ` +
           `servicios del escritorio de arriba, más el Secret Service para los tokens.</li>` +
           `<li>En Windows, e instalado normalmente en Linux, se ejecuta con los permisos de tu ` +

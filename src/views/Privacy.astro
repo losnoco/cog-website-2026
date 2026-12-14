@@ -1,0 +1,76 @@
+---
+// One app's privacy policy, in either language. The words are in
+// src/strings/privacy-cog.ts and privacy-xpcog.ts; this only lays them out.
+
+import Base from "../layouts/Base.astro";
+import { localePath, t, type Lang } from "../i18n";
+import { policyPage as s, type PolicyApp } from "../strings/privacy";
+import { cogPolicy } from "../strings/privacy-cog";
+import { xpcogPolicy } from "../strings/privacy-xpcog";
+
+interface Props {
+  lang: Lang;
+  app: PolicyApp;
+}
+
+const { lang, app } = Astro.props;
+const policy = app === "cog" ? cogPolicy : xpcogPolicy;
+const home = app === "cog" ? "/" : "/xpcog";
+const brand = app === "cog" ? "Cog" : "XPCog";
+---
+
+<Base
+  lang={lang}
+  path={policy.path}
+  title={t(policy.title, lang)}
+  description={t(policy.description, lang)}
+  ogTitle={t(policy.title, lang)}
+  brand={{ href: localePath(lang, home), label: brand }}
+  nav={[
+    { href: localePath(lang, home), label: s.nav[app] },
+    {
+      href: localePath(lang, app === "cog" ? "/xpcog/privacy" : "/privacy"),
+      label: s.other[app],
+    },
+  ]}
+  privacyPath={policy.path}
+>
+  <!-- Hero -->
+  <div class="jumbotron">
+    <div class="enter-stagger">
+      <div class="sec-label">{t(s.label, lang)} · {brand}</div>
+      <h2 class="hero-title">{t(policy.heroTitle, lang)}</h2>
+      <p class="text-body mb-3" set:html={t(policy.intro, lang)} />
+      <div class="hero-meta">
+        {t(s.effective, lang)} {t(policy.effective, lang)}
+      </div>
+    </div>
+  </div>
+
+  <nav class="policy-contents" aria-labelledby="policy-contents">
+    <div class="sec-label" id="policy-contents">{t(s.contents, lang)}</div>
+    <ol>
+      {
+        policy.sections.map((section) => (
+          <li>
+            <a href={"#" + section.id}>{t(section.heading, lang)}</a>
+          </li>
+        ))
+      }
+    </ol>
+  </nav>
+
+  {
+    policy.sections.map((section) => (
+      <section
+        id={section.id}
+        class="py-8 border-b border-border scroll-reveal-group"
+      >
+        <h2 class="text-heading font-bold tracking-heading mb-3">
+          {t(section.heading, lang)}
+        </h2>
+        <div class="policy" set:html={t(section.body, lang)} />
+      </section>
+    ))
+  }
+</Base>

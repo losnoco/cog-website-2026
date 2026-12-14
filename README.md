@@ -41,6 +41,16 @@ Browsers whose first language is Spanish are sent to `/es/` by Netlify
 which Netlify honours over the browser's language, so picking English sticks.
 A new page needs its line in `_redirects` too.
 
+## Privacy policies
+
+`/privacy` is Cog's policy and `/xpcog/privacy` is XPCog's, each in both
+languages. The words are in `src/strings/privacy-cog.ts` and
+`privacy-xpcog.ts`, with the sections they share — this website, children,
+rights, changes — in `src/strings/privacy.ts`. They describe what each app's
+code does, with the source files noted beside each part. When an app starts or
+stops sending anything off the device, change its file in both languages and
+move its `effective` date.
+
 ## Commands
 
 | Command         | Action                                       |

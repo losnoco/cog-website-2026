@@ -11,18 +11,20 @@ export const common = {
   otherLanguage: { en: "Leer en español", es: "Read in English" },
   builtWithAstro: { en: "Built with Astro", es: "Hecho con Astro" },
   /** HTML. */
-  footer: (lang: Lang, acknowledgementsHref: string) =>
+  footer: (lang: Lang, acknowledgementsHref: string, privacyHref: string) =>
     ({
       en:
         `&copy; 2021–2026 <a href="https://kode54.net">Christopher Snowhill</a> and Kevin López Brante. ` +
         `<a href="https://cogx.org/">Originally developed</a> by ` +
         `<a href="http://vspader.com/">Vincent Spader</a>. ` +
-        `<a href="${acknowledgementsHref}">Acknowledgements</a>.`,
+        `<a href="${acknowledgementsHref}">Acknowledgements</a>. ` +
+        `<a href="${privacyHref}">Privacy</a>.`,
       es:
         `&copy; 2021–2026 <a href="https://kode54.net">Christopher Snowhill</a> y Kevin López Brante. ` +
         `<a href="https://cogx.org/">Desarrollado originalmente</a> por ` +
         `<a href="http://vspader.com/">Vincent Spader</a>. ` +
-        `<a href="${acknowledgementsHref}">Agradecimientos</a>.`,
+        `<a href="${acknowledgementsHref}">Agradecimientos</a>. ` +
+        `<a href="${privacyHref}">Privacidad</a>.`,
     })[lang],
 };
 

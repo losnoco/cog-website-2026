@@ -375,6 +375,32 @@
   }
   .release-notes img { @apply max-w-full; }
 
+  /* Privacy policies — prose to be read, so body size and full contrast,
+     unlike the quiet release notes. */
+  .policy { @apply text-body; line-height: 1.7; max-width: 48rem; }
+  .policy > :first-child { @apply mt-0; }
+  .policy h3 {
+    @apply text-subheading font-semibold text-text mt-6 mb-1 tracking-subheading;
+  }
+  .policy p { @apply my-3; }
+  .policy ul { @apply list-disc my-3; padding-left: 1.25rem; }
+  .policy li { @apply py-0.5; }
+  .policy code {
+    @apply bg-surface-2 rounded-code px-1 py-0.5 text-[0.85em];
+    font-family: var(--font-mono);
+    overflow-wrap: anywhere;
+  }
+  .policy-address {
+    @apply not-italic my-3 pl-3 border-l-2 border-border;
+  }
+  .policy-contents { @apply mb-2; }
+  .policy-contents ol {
+    @apply list-decimal text-technical m-0;
+    padding-left: 1.35rem;
+    columns: 2 16rem;
+  }
+  .policy-contents li { @apply py-0.5; }
+
   /* Legacy grid */
   .legacy-grid {
     display: grid;

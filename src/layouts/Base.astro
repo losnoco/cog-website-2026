@@ -30,10 +30,24 @@ interface Props {
   brand: { href: string; label: string };
   nav: NavLink[];
   donate?: boolean;
+  /**
+   * The footer's privacy link, in English: Cog's policy unless the page is
+   * XPCog's. The Spanish one is derived.
+   */
+  privacyPath?: string;
 }
 
-const { lang, path, title, description, ogTitle, brand, nav, donate } =
-  Astro.props;
+const {
+  lang,
+  path,
+  title,
+  description,
+  ogTitle,
+  brand,
+  nav,
+  donate,
+  privacyPath = "/privacy",
+} = Astro.props;
 
 const other: Lang = lang === "en" ? "es" : "en";
 const url = (l: Lang) => new URL(localePath(l, path), Astro.site).href;
@@ -195,7 +209,11 @@ const pageUrl = url(lang);
       <!-- Footer -->
       <footer class="site-footer">
         <div
-          set:html={common.footer(lang, localePath(lang, "/acknowledgements"))}
+          set:html={common.footer(
+            lang,
+            localePath(lang, "/acknowledgements"),
+            localePath(lang, privacyPath),
+          )}
         />
         <div class="flex items-center gap-3">
           <a href="https://losno.co" class="wordmark">

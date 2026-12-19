@@ -76,7 +76,7 @@ export const xpcog = {
         "It is not on Google Play yet: allow your browser or file manager to install apps, then " +
         "open the APK; later versions install over it and keep your playlists and settings. " +
         `It is signed with XPCog's own key, SHA-256 <code class="cert-digest">${CERT_SHA256}</code>. ` +
-        `No macOS build: on a Mac, <a href="${cogHref}">Cog itself</a> is the player.`,
+        `No macOS or iOS build: on a Mac, iPhone or iPad, <a href="${cogHref}">Cog itself</a> is the player.`,
       es: (cogHref: string) =>
         "<strong>Windows</strong> 10 versión 1809 o posterior, de 64 bits; el instalador " +
         "descarga el Windows App Runtime de Microsoft si falta. " +
@@ -87,7 +87,7 @@ export const xpcog = {
         "instale apps y abre el APK; las versiones siguientes se instalan encima y conservan tus " +
         "listas de reproducción y tu configuración. " +
         `Está firmado con la clave propia de XPCog, SHA-256 <code class="cert-digest">${CERT_SHA256}</code>. ` +
-        `No hay versión para macOS: en un Mac, el reproductor es <a href="${cogHref}">el propio Cog</a>.`,
+        `No hay versión para macOS ni iOS: en un Mac, iPhone o iPad, el reproductor es <a href="${cogHref}">el propio Cog</a>.`,
     },
     /** HTML. */
     aur: {

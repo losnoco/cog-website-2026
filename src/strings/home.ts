@@ -203,8 +203,8 @@ export const FEATURES_EVERYWHERE: Item[] = [
   },
   {
     text: {
-      en: `Synced lyrics that follow playback and seek to any line you pick, from the file's own tags, a <code>.lrc</code> file beside it, or <a href="https://lrclib.net">LRCLIB</a> when it has none`,
-      es: `Letras sincronizadas que siguen la reproducción y saltan a la línea que elijas, desde las etiquetas del propio archivo, un archivo <code>.lrc</code> junto a él, o <a href="https://lrclib.net">LRCLIB</a> cuando no las tiene`,
+      en: `Synced lyrics that follow playback and seek to any line you pick, from the file's own tags, a <code>.lrc</code> or plain <code>.txt</code> file beside it, or <a href="https://lrclib.net">LRCLIB</a> when it has none`,
+      es: `Letras sincronizadas que siguen la reproducción y saltan a la línea que elijas, desde las etiquetas del propio archivo, un archivo <code>.lrc</code> o de texto <code>.txt</code> junto a él, o <a href="https://lrclib.net">LRCLIB</a> cuando no las tiene`,
     },
   },
   {
@@ -251,8 +251,8 @@ export const FEATURES_EVERYWHERE: Item[] = [
       },
       {
         text: {
-          en: "The Track Map: the track end to end, with its sections, key changes, a lane each for vocals, drums, bass, and other instruments, its loudness, and its bars and beats. Click to play from any point, and zoom down to five seconds across.",
-          es: "El mapa de la pista: la pista de principio a fin, con sus secciones, los cambios de tonalidad, un carril para las voces, la batería, el bajo y los demás instrumentos, su sonoridad, y sus compases y pulsos. Haz clic para reproducir desde cualquier punto, y acerca hasta ver cinco segundos de lado a lado.",
+          en: "The Track Map: the track end to end, with its sections, key changes, a lane each for vocals, drums, bass, and other instruments, its loudness, and its bars and beats. Click to play from any point, zoom down to five seconds across, and turn off the lanes or the loudness you don't need.",
+          es: "El mapa de la pista: la pista de principio a fin, con sus secciones, los cambios de tonalidad, un carril para las voces, la batería, el bajo y los demás instrumentos, su sonoridad, y sus compases y pulsos. Haz clic para reproducir desde cualquier punto, acerca hasta ver cinco segundos de lado a lado, y oculta los carriles o la sonoridad que no necesites.",
         },
       },
       {
@@ -330,8 +330,8 @@ export const FEATURES_MAC: Item[] = [
   },
   {
     text: {
-      en: "The playlist in columns, a Comment column among them, or in a simple layout of two-line rows with album art, as on iPhone and iPad; the playing track is shown in bold",
-      es: "La playlist en columnas, entre ellas una de comentarios, o en una disposición simple de filas de dos líneas con carátula, como en iPhone y iPad; la pista en reproducción se muestra en negrita",
+      en: "The playlist in columns, a Comment column among them, or in a simple layout of two-line rows with album art, as on iPhone and iPad, numbered by position or by track and disc if you like; the playing track is shown in bold",
+      es: "La playlist en columnas, entre ellas una de comentarios, o en una disposición simple de filas de dos líneas con carátula, como en iPhone y iPad, numeradas por posición o por pista y disco si quieres; la pista en reproducción se muestra en negrita",
     },
   },
   {
@@ -353,6 +353,14 @@ export const FEATURES_MAC: Item[] = [
       en: "Dockable panes: the spectrum, the VU meter, the waveform, projectM, the Track Map, the lyrics, and both inspectors dock around the playlist or float in their own windows",
       es: "Paneles acoplables: el analizador, el vúmetro, la forma de onda, projectM, el mapa de la pista, las letras y los dos inspectores se acoplan alrededor de la playlist o flotan en sus propias ventanas",
     },
+    children: [
+      {
+        text: {
+          en: "Docked at a side, the VU meter stands upright, its bars rising from the bottom",
+          es: "Acoplado a un costado, el vúmetro se pone de pie, con sus barras subiendo desde abajo",
+        },
+      },
+    ],
   },
   {
     text: {
@@ -373,6 +381,12 @@ export const FEATURES_MAC: Item[] = [
         },
       },
     ],
+  },
+  {
+    text: {
+      en: "A light or dark appearance for Cog's windows, apart from the one macOS uses",
+      es: "Una apariencia clara u oscura para las ventanas de Cog, aparte de la que usa macOS",
+    },
   },
   {
     text: {
@@ -480,6 +494,14 @@ export const FEATURES_IOS: Item[] = [
       en: "Search the playlist by title, artist, or album",
       es: "Búsqueda en la playlist por título, artista o álbum",
     },
+    children: [
+      {
+        text: {
+          en: "Rows numbered by their place in the playlist, or by track, with the disc on albums of more than one",
+          es: "Filas numeradas por su lugar en la playlist, o por pista, con el disco en los álbumes de más de uno",
+        },
+      },
+    ],
   },
   {
     text: {

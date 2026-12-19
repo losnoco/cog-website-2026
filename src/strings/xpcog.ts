@@ -135,7 +135,8 @@ export const xpcog = {
 };
 
 // ------------------------------------------------------------------ features
-// From XPCog's README and docs/FEATURES.md, as of 4.2.0. The Spanish uses the
+// From XPCog's README and docs/FEATURES.md, as of 5.1.1, and app-android/ for the
+// Android player. The Spanish uses the
 // words of uicore/locale/es.po, which differ from Cog's in places: lista de
 // reproducción, portada, espectro, reproductor mini.
 
@@ -160,8 +161,8 @@ export const FEATURES: Item[] = [
       },
       {
         text: {
-          en: "MIDI on a SoundFont bank (one ships with it), an emulated OPL3, or a Roland SC-55 from ROMs you supply",
-          es: "MIDI con un banco SoundFont (viene uno incluido), un OPL3 emulado o un Roland SC-55 a partir de ROMs que tú aportas",
+          en: "MIDI on a SoundFont bank (one ships with it; SF2, SF3, and SF4), an emulated OPL3, or a Roland SC-55 from ROMs you supply, and a bank of their own for Yamaha XG files if you choose one",
+          es: "MIDI con un banco SoundFont (viene uno incluido; SF2, SF3 y SF4), un OPL3 emulado o un Roland SC-55 a partir de ROMs que tú aportas, y un banco propio para los archivos Yamaha XG si eliges uno",
         },
       },
       {
@@ -216,6 +217,14 @@ export const FEATURES: Item[] = [
       en: "Tag editor: edit the tags and cover of one file, or the tags of a whole selection at once, with any tag name and several values where the format keeps them",
       es: "Editor de etiquetas: edita las etiquetas y la portada de un archivo, o las etiquetas de toda una selección a la vez, con cualquier nombre de etiqueta y varios valores donde el formato los admite",
     },
+    children: [
+      {
+        text: {
+          en: "Chapters in MP3, MP4, and Matroska files, played as rows of their own; MP4 chapters are written both ways, so every player shows them, and MP3 chapters play even in builds without FFmpeg",
+          es: "Capítulos en archivos MP3, MP4 y Matroska, reproducidos como filas propias; los de MP4 se escriben de las dos formas, para que todos los reproductores los muestren, y los de MP3 suenan incluso en compilaciones sin FFmpeg",
+        },
+      },
+    ],
   },
   {
     text: {
@@ -243,14 +252,46 @@ export const FEATURES: Item[] = [
   },
   {
     text: {
-      en: "Media keys and Now Playing through SMTC on Windows and MPRIS on Linux, a tray icon, and track notifications",
-      es: "Teclas multimedia y «En reproducción» mediante SMTC en Windows y MPRIS en Linux, un icono en la bandeja y notificaciones de pista",
+      en: "Media keys and Now Playing through SMTC on Windows and MPRIS on Linux, a tray icon, and track notifications; on Android, the media notification, the lock screen, and headset and Bluetooth controls",
+      es: "Teclas multimedia y «En reproducción» mediante SMTC en Windows y MPRIS en Linux, un icono en la bandeja y notificaciones de pista; en Android, la notificación multimedia, la pantalla bloqueada y los controles de audífonos y Bluetooth",
     },
     children: [
       {
         text: {
           en: "On Windows, a taskbar badge and progress bar",
           es: "En Windows, un distintivo y una barra de progreso en la barra de tareas",
+        },
+      },
+    ],
+  },
+  {
+    text: {
+      en: "On Android, a player laid out like Cog's on iPhone: the playlist with album art, search, sort, and swipes to queue or remove, a mini player, and Now Playing in the album's colours",
+      es: "En Android, un reproductor con la disposición de Cog en iPhone: la lista de reproducción con portadas, búsqueda, orden y gestos para encolar o quitar, un reproductor mini, y «En reproducción» con los colores del álbum",
+    },
+    children: [
+      {
+        text: {
+          en: "The waveform seek bar, and a spectrum or an oscilloscope over the art",
+          es: "La barra de progreso con forma de onda, y espectro u osciloscopio sobre la portada",
+        },
+      },
+      {
+        text: {
+          en: "Now Playing split at the hinge of a half-folded phone, side by side in landscape and on a flip phone's cover screen, and beside the playlist on a wide screen",
+          es: "«En reproducción» dividido en la bisagra de un teléfono plegado a medias, lado a lado en horizontal y en la pantalla exterior de un teléfono de tapa, y junto a la lista de reproducción en una pantalla ancha",
+        },
+      },
+      {
+        text: {
+          en: "Lyrics, the equalizer, speed, ListenBrainz, and the desktop's settings",
+          es: "Letras, el ecualizador, la velocidad, ListenBrainz y la configuración del escritorio",
+        },
+      },
+      {
+        text: {
+          en: "Music folders you grant, played where they are, and files opened or shared from other apps",
+          es: "Carpetas de música a las que das acceso, reproducidas donde están, y archivos abiertos o compartidos desde otras apps",
         },
       },
     ],

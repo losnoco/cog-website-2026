@@ -199,6 +199,12 @@ export const FEATURES_EVERYWHERE: Item[] = [
           es: "O todas las etiquetas del archivo tal cual, cada una con su propio nombre",
         },
       },
+      {
+        text: {
+          en: "Coming in a future release: copy a raw tag's name, value, or a text template that uses it",
+          es: "En una próxima versión: copia el nombre de una etiqueta, su valor o una plantilla de texto que la usa",
+        },
+      },
     ],
   },
   {
@@ -230,6 +236,20 @@ export const FEATURES_EVERYWHERE: Item[] = [
       en: "Spectrum visualization, a stereo VU meter, and a waveform shown as an oscilloscope or a scrolling envelope",
       es: "Analizador, vúmetro estéreo y forma de onda, como osciloscopio o como envolvente en movimiento",
     },
+  },
+  {
+    text: {
+      en: "3D Visualizer with seven scenes that react to the music, adjustable cameras and styles, and full-screen playback controls",
+      es: "Visualizador 3D con siete escenas que reaccionan a la música, cámaras y estilos ajustables, y controles de reproducción en pantalla completa",
+    },
+    children: [
+      {
+        text: {
+          en: "Track Landscape, Instrument Highway, and Musical Galaxy use Track Map analysis when available",
+          es: "Paisaje de la pista, Autopista de instrumentos y Galaxia musical usan el análisis del mapa de la pista cuando está disponible",
+        },
+      },
+    ],
   },
   {
     text: {
@@ -330,8 +350,28 @@ export const FEATURES_MAC: Item[] = [
   },
   {
     text: {
-      en: "The playlist in columns, a Comment column among them, or in a simple layout of two-line rows with album art, as on iPhone and iPad, numbered by position or by track and disc if you like; the playing track is shown in bold",
-      es: "La playlist en columnas, entre ellas una de comentarios, o en una disposición simple de filas de dos líneas con carátula, como en iPhone y iPad, numeradas por posición o por pista y disco si quieres; la pista en reproducción se muestra en negrita",
+      en: "The playlist in columns, including a Comment column, or as a Simple Playlist with two-line rows and album art. Number rows by position or by track and disc. The playing track appears in bold.",
+      es: "La playlist en columnas, incluida una de comentarios, o como playlist simple, con filas de dos líneas y carátula. Puedes numerar las filas por posición o por pista y disco. La pista en reproducción aparece en negrita.",
+    },
+    children: [
+      {
+        text: {
+          en: "Custom sorting by multiple fields, each in ascending or descending order. Each playlist remembers its sort settings until you quit Cog.",
+          es: "Orden personalizado por varios campos, cada uno en orden ascendente o descendente. Cada playlist recuerda sus criterios de orden hasta que cierras Cog.",
+        },
+      },
+      {
+        text: {
+          en: "Coming in a future release: templates that use track tags to customize Simple Playlist rows and the window title and subtitle",
+          es: "En una próxima versión: plantillas que usan las etiquetas de las pistas para personalizar las filas de la playlist simple y el título y subtítulo de la ventana",
+        },
+      },
+    ],
+  },
+  {
+    text: {
+      en: "Coming in a future release: scan selected tracks for loudness and save ReplayGain tags for individual tracks or albums, with the option to skip files that already have gain tags",
+      es: "En una próxima versión: mide la sonoridad de las pistas seleccionadas y guarda etiquetas ReplayGain por pista o por álbum, con la opción de omitir los archivos que ya las tienen",
     },
   },
   {
@@ -350,8 +390,8 @@ export const FEATURES_MAC: Item[] = [
   },
   {
     text: {
-      en: "Dockable panes: the spectrum, the VU meter, the waveform, projectM, the Track Map, the lyrics, and both inspectors dock around the playlist or float in their own windows",
-      es: "Paneles acoplables: el analizador, el vúmetro, la forma de onda, projectM, el mapa de la pista, las letras y los dos inspectores se acoplan alrededor de la playlist o flotan en sus propias ventanas",
+      en: "Dockable panes: the spectrum, the VU meter, the waveform, projectM, the 3D Visualizer, the Track Map, the lyrics, and both inspectors dock around the playlist or float in their own windows",
+      es: "Paneles acoplables: el analizador, el vúmetro, la forma de onda, projectM, el visualizador 3D, el mapa de la pista, las letras y los dos inspectores se acoplan alrededor de la playlist o flotan en sus propias ventanas",
     },
     children: [
       {
@@ -463,6 +503,12 @@ export const FEATURES_IOS: Item[] = [
       },
       {
         text: {
+          en: "Open the full-screen 3D Visualizer from Now Playing and explore its scenes in portrait or landscape",
+          es: "Abre el visualizador 3D en pantalla completa desde En reproducción y explora sus escenas en vertical u horizontal",
+        },
+      },
+      {
+        text: {
           en: "The audio format between the times, as in ALAC · 24-bit/96 kHz · 2116 kbps",
           es: "El formato de audio entre los tiempos, como ALAC · 24-bit/96 kHz · 2116 kbps",
         },
@@ -499,6 +545,12 @@ export const FEATURES_IOS: Item[] = [
         text: {
           en: "Rows numbered by their place in the playlist, or by track, with the disc on albums of more than one",
           es: "Filas numeradas por su lugar en la playlist, o por pista, con el disco en los álbumes de más de uno",
+        },
+      },
+      {
+        text: {
+          en: "Coming in a future release: customize the text in playlist rows with templates that use track tags",
+          es: "En una próxima versión: personaliza el texto de las filas de la playlist con plantillas que usan las etiquetas de las pistas",
         },
       },
     ],

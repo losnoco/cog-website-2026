@@ -52,6 +52,7 @@ const {
 const other: Lang = lang === "en" ? "es" : "en";
 const url = (l: Lang) => new URL(localePath(l, path), Astro.site).href;
 const pageUrl = url(lang);
+const breakEnds = "2027-02-01T00:00:00-03:00";
 ---
 
 <html lang={lang}>
@@ -204,6 +205,24 @@ const pageUrl = url(lang);
     </header>
 
     <div class="max-w-content mx-auto px-4 py-6">
+      {
+        Date.now() < Date.parse(breakEnds) && (
+          <p
+            id="project-break"
+            data-until={breakEnds}
+            class="mb-6 rounded-note border-l-4 border-purple bg-surface px-4 py-3 text-body text-text"
+          >
+            {t(common.projectBreak, lang)}
+          </p>
+        )
+      }
+      <script is:inline>
+        // The static site may not be rebuilt when the break ends.
+        const notice = document.getElementById("project-break");
+        if (notice && Date.now() >= Date.parse(notice.dataset.until)) {
+          notice.remove();
+        }
+      </script>
       <slot />
 
       <!-- Footer -->

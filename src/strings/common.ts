@@ -4,6 +4,10 @@
 import type { Lang } from "../i18n";
 
 export const common = {
+  projectBreak: {
+    en: "We’re taking a break from our projects until February 2027.",
+    es: "Haremos una pausa en nuestros proyectos hasta febrero de 2027.",
+  },
   menu: { en: "Menu", es: "Menú" },
   donate: { en: "Donate", es: "Donar" },
   // The language switcher's label, for screen readers; its visible text is

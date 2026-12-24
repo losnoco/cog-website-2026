@@ -199,12 +199,6 @@ export const FEATURES_EVERYWHERE: Item[] = [
           es: "O todas las etiquetas del archivo tal cual, cada una con su propio nombre",
         },
       },
-      {
-        text: {
-          en: "Coming in a future release: copy a raw tag's name, value, or a text template that uses it",
-          es: "En una próxima versión: copia el nombre de una etiqueta, su valor o una plantilla de texto que la usa",
-        },
-      },
     ],
   },
   {
@@ -362,16 +356,22 @@ export const FEATURES_MAC: Item[] = [
       },
       {
         text: {
-          en: "Coming in a future release: templates that use track tags to customize Simple Playlist rows and the window title and subtitle",
-          es: "En una próxima versión: plantillas que usan las etiquetas de las pistas para personalizar las filas de la playlist simple y el título y subtítulo de la ventana",
+          en: "Text Formatting with live previews for templates that customize Simple Playlist rows and the window title and subtitle",
+          es: "Formato de texto con vista previa para las plantillas que personalizan las filas de la playlist simple y el título y el subtítulo de la ventana",
         },
       },
     ],
   },
   {
     text: {
-      en: "Coming in a future release: scan selected tracks for loudness and save ReplayGain tags for individual tracks or albums, with the option to skip files that already have gain tags",
-      es: "En una próxima versión: mide la sonoridad de las pistas seleccionadas y guarda etiquetas ReplayGain por pista o por álbum, con la opción de omitir los archivos que ya las tienen",
+      en: "ReplayGain scanning: measure selected tracks and write gain tags per track, for the selection as one album, or for albums grouped by their tags. Overwrite or skip files that already have gain tags.",
+      es: "Escaneo de ReplayGain: mide la sonoridad de las pistas seleccionadas y guarda etiquetas de ganancia por pista, para toda la selección como un álbum, o para álbumes agrupados según sus etiquetas. Puedes sobrescribir las etiquetas de ganancia existentes u omitir esos archivos.",
+    },
+  },
+  {
+    text: {
+      en: "In the Info window, right-click a raw tag to copy its name, its value, or a template expression that uses it",
+      es: "En la ventana de información, haz clic derecho en una etiqueta sin procesar para copiar su nombre, su valor o una expresión que la usa en una plantilla",
     },
   },
   {
